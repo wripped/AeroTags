@@ -2,3 +2,4 @@
 .SR.OG:usr_xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
 .PULSE.<color=#FF5ED1>ATool Developer</color>:Ear
 .RAIN.<color=#FF0000>EPIK</color>:Yen
+.RAIN.<color=#FF0000>3L Demon</color>:Yen
